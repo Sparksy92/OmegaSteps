@@ -1,0 +1,19 @@
+Generate ONE module using the MODULE_SCHEMA.
+
+CONSTRAINTS:
+- Target age: 9–11
+- Operating System: Windows 10/11
+- Environment: Home computer
+- No prior coding knowledge
+
+MODULE PARAMETERS:
+PHASE: Computer Foundations
+MODULE_TITLE: (you specify)
+MODULE_ID: (you specify)
+
+DEPENDENCY CHECK:
+Before generating, verify that all prerequisites are either:
+- Already covered in earlier modules
+- Or explicitly listed under PREREQUISITES
+
+If any dependency is missing, STOP and list the missing prerequisite instead of generating the module.

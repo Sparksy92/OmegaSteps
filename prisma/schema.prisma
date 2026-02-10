@@ -1,0 +1,43 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String    @id @default(cuid())
+  operatorId String   @unique // The login ID (e.g. "student1")
+  role      String    @default("STUDENT") // STUDENT or ADMIN
+  createdAt DateTime  @default(now())
+  progress  Progress?
+}
+
+model Progress {
+  id          String   @id @default(cuid())
+  userId      String   @unique
+  user        User     @relation(fields: [userId], references: [id])
+  
+  // Academic Data
+  activeModuleId Int      @default(0)
+  xp             Int      @default(0)
+  unlockedModules String  @default("[0]") // JSON string of IDs
+  completedModules String @default("[]")  // JSON string of IDs
+  initializedModules String @default("[]") // JSON string of IDs
+  
+  // Complex Data (Stored as JSON strings for SQLite simplicity)
+  commandHistory String   @default("[]")
+  quizDetails    String   @default("{}")
+  competencies   String   @default("{\"VCS\":0,\"SYS\":0,\"DEV\":0,\"SEC\":0}")
+  sessionDurations String @default("{}")
+  fileSystem     String   @default("{\"root\":{\"type\":\"dir\",\"children\":{}}}") // The VFS
+  roomProgress   String   @default("{}") // JSON string of IDs { "moduleId": ["taskId"] }
+  
+  instructorFeedback String?
+  updatedAt DateTime @updatedAt
+}

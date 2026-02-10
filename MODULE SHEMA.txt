@@ -1,0 +1,35 @@
+MODULE_ID:
+MODULE_TITLE:
+PHASE:
+PREREQUISITES:
+ESTIMATED_TIME:
+
+LEARNING_OBJECTIVES:
+- (Bullet list)
+
+NEW_TERMS:
+- TERM: Definition (child-friendly, literal)
+
+CORE_CONCEPTS:
+- (Short explanations, no tasks)
+
+GUIDED_EXAMPLES:
+- Example 1
+- Example 2
+
+HANDS_ON_TASKS:
+1. Step-by-step task
+2. Step-by-step task
+
+COMMON_MISTAKES:
+- Mistake → Explanation
+
+SAFETY_AND_RESPONSIBILITY:
+- (If applicable, otherwise explicitly say "None")
+
+WHY_THIS_MATTERS:
+- (Connects to real-world or future learning)
+
+MASTERY_CHECKLIST:
+- [ ] Item
+- [ ] Item

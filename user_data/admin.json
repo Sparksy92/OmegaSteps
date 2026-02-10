@@ -1,0 +1,45 @@
+{
+  "activeModuleId": 0,
+  "initializedModuleIds": [],
+  "completedModuleIds": [],
+  "unlockedModuleIds": [
+    0
+  ],
+  "xp": 0,
+  "commandHistory": [],
+  "quizDetails": {},
+  "competencies": {
+    "VCS": 0,
+    "SYS": 0,
+    "DEV": 0,
+    "SEC": 0
+  },
+  "fileSystem": {
+    "root": {
+      "type": "dir",
+      "children": {
+        "Documents": {
+          "type": "dir",
+          "children": {}
+        },
+        "Downloads": {
+          "type": "dir",
+          "children": {}
+        },
+        "omega_project": {
+          "type": "dir",
+          "children": {
+            "README.md": {
+              "type": "file",
+              "content": "# Welcome to Omega Project\nCapture the flag and master the machine."
+            }
+          }
+        },
+        "secret.txt": {
+          "type": "file",
+          "content": "FLAG{TH3_JOURN3Y_B3G1N5}"
+        }
+      }
+    }
+  }
+}
